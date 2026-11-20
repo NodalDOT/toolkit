@@ -22,7 +22,7 @@ const EXAMPLES: Record<string, () => PromiseCore<unknown>> = {
   passThrough: () =>
     new PromiseCore<number>((_, reject) => reject(boom()))
       .then((x) => x * 2)
-      .catch((error: Error) => `caught ${error.message}`),
+      .catch((error) => `caught ${error instanceof Error ? error.message : String(error)}`),
   thenable: () =>
     new PromiseCore((resolve) =>
       resolve({

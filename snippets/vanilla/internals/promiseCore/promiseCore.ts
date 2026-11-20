@@ -4,8 +4,7 @@ type Executor<T> = (resolve: Resolve<T>, reject: Reject) => void;
 type Reaction = (result: unknown) => void;
 
 type OnFulfilled<T, R> = ((value: T) => R | PromiseLike<R>) | null | undefined;
-// eslint-disable-next-line @typescript-eslint/no-explicit-any
-type OnRejected<R> = ((reason: any) => R | PromiseLike<R>) | null | undefined;
+type OnRejected<R> = ((reason: unknown) => R | PromiseLike<R>) | null | undefined;
 
 type PromiseStatus = "pending" | "fulfilled" | "rejected";
 

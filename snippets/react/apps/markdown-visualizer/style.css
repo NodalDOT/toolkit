@@ -1,0 +1,48 @@
+.markdown {
+  margin-inline: auto;
+  max-inline-size: 70ch;
+  overflow-wrap: anywhere;
+  line-height: 1.5;
+}
+
+.markdown :where(h1, h2, h3, h4, h5, h6) {
+  margin-block: 1.5rem 0.5rem;
+  line-height: 1.25;
+}
+
+.markdown h1 {
+  margin-block-start: 0;
+  font-size: var(--font-size-xl, 1.125rem);
+}
+
+.markdown :where(h2, h3) {
+  font-size: 1rem;
+}
+
+.markdown :where(p, ul, ol) {
+  margin-block: 0 0.75rem;
+}
+
+.markdown :where(ul, ol) {
+  padding-inline-start: 1.5rem;
+}
+
+.markdown a {
+  color: var(--color-blue, LinkText);
+}
+
+.markdown table {
+  inline-size: 100%;
+  border-collapse: collapse;
+  text-align: start;
+}
+
+.markdown :where(th, td) {
+  padding: 0.5rem 0.75rem;
+  border: 1px solid var(--border, ButtonBorder);
+}
+
+.markdown th {
+  background: var(--surface, ButtonFace);
+  text-align: inherit;
+}
