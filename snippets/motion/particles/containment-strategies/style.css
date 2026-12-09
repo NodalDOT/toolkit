@@ -1,0 +1,98 @@
+.containment-demo {
+  --x: 50;
+  --y: 50;
+  --size: 40;
+  --grid-x: 50fr auto 50fr;
+  --grid-y: 50fr auto 50fr;
+  --particle-size: calc(var(--size) * 1px);
+}
+
+.controls,
+.examples {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr));
+  gap: 1.5rem;
+}
+
+.controls {
+  margin-block-end: 1.5rem;
+}
+
+.controls label {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 0.25rem;
+}
+
+.controls input {
+  grid-column: 1 / -1;
+  margin: 0;
+  accent-color: #9b91ed;
+}
+
+.examples figure {
+  margin: 0;
+}
+
+.examples figcaption {
+  margin-block-start: 0.75rem;
+}
+
+.stage {
+  position: relative;
+  min-height: 9rem;
+  outline: 1px solid #696484;
+  background: #191827;
+}
+
+.particle {
+  display: grid;
+  place-items: center;
+  width: var(--particle-size);
+  height: var(--particle-size);
+  color: #d8d7ff;
+  line-height: 1;
+  font-size: var(--particle-size);
+}
+
+.centered {
+  position: absolute;
+  top: calc(var(--y) * 1%);
+  left: calc(var(--x) * 1%);
+  transform: translate(-50%, -50%);
+}
+
+.inset {
+  position: absolute;
+  inset: calc(var(--particle-size) / 2);
+  outline: 1px dashed #696484;
+}
+
+.grid {
+  display: grid;
+  grid-template-rows: var(--grid-y);
+  grid-template-columns: var(--grid-x);
+  height: 9rem;
+}
+
+.grid .particle {
+  grid-area: 2 / 2;
+}
+
+.grid::before,
+.grid::after {
+  position: absolute;
+  inset: 0;
+  content: "";
+  pointer-events: none;
+}
+
+.grid::before {
+  grid-area: 1 / 2 / -1 / 3;
+  border-inline: 1px dashed #696484;
+}
+
+.grid::after {
+  grid-area: 2 / 1 / 3 / -1;
+  border-block: 1px dashed #696484;
+}

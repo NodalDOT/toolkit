@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <template data-html-content="snippet-head"></template>
+    <link rel="stylesheet" href="./style.css" />
+    <title>Containment strategies</title>
+  </head>
+  <body data-theme="%DEFAULT_THEME%">
+    <template data-html-script="snippet-theme"></template>
+    <main class="snippet">
+      <h1 class="snippet-title">Containment strategies</h1>
+      <div class="containment-demo">
+        <div class="controls">
+          <label>
+            X <span aria-hidden="true">50%</span>
+            <input type="range" name="x" min="0" max="100" value="50" />
+          </label>
+          <label>
+            Y <span aria-hidden="true">50%</span>
+            <input type="range" name="y" min="0" max="100" value="50" />
+          </label>
+          <label>
+            Size <span aria-hidden="true">40px</span>
+            <input type="range" name="size" min="16" max="72" value="40" />
+          </label>
+        </div>
+        <div class="examples">
+          <figure>
+            <div class="stage">
+              <span class="particle centered" aria-hidden="true">✦</span>
+            </div>
+            <figcaption>
+              <strong>Transform</strong> · Centers the particle on the point.
+              Edges can overflow.
+            </figcaption>
+          </figure>
+          <figure>
+            <div class="stage">
+              <div class="inset">
+                <span class="particle centered" aria-hidden="true">✦</span>
+              </div>
+            </div>
+            <figcaption>
+              <strong>Inner container</strong> · Insets the positioning area by
+              half the particle size.
+            </figcaption>
+          </figure>
+          <figure>
+            <div class="stage grid">
+              <span class="particle" aria-hidden="true">✦</span>
+            </div>
+            <figcaption>
+              <strong>Grid</strong> · Places the particle between tracks that
+              divide the remaining space.
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </main>
+    <script type="module" src="./script.js"></script>
+  </body>
+</html>
