@@ -1,0 +1,33 @@
+.starry-night {
+  position: relative;
+  color-scheme: dark;
+  background: linear-gradient(to bottom, #242334, #14141d);
+  min-height: 60vh;
+  border: 2px solid #3f3c58;
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.particleButton {
+  position: absolute;
+  z-index: 2;
+  left: 0;
+  right: 0;
+  bottom: 1rem;
+  width: fit-content;
+  margin-inline: auto;
+  padding: 1rem 3rem;
+  border: none;
+  border-bottom: 3px solid #45348a;
+  border-radius: 6px;
+  background: #6550b3;
+  color: #f9f6ff;
+  font: inherit;
+  font-weight: 900;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.particleButton:active {
+  border-bottom-width: 1px;
+}
