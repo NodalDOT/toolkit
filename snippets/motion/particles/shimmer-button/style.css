@@ -1,0 +1,63 @@
+.shimmer-button {
+  position: relative;
+  display: block;
+  padding: 1rem 3rem;
+  overflow: hidden;
+  box-shadow:
+    inset 0px -1px 2px hsl(250deg 45% 32% / 0.5),
+    inset 0px -3px 6px hsl(250deg 45% 32% / 0.4),
+    inset 0px 5px 5px hsl(237deg 100% 94% / 0.75);
+  border: none;
+  border-radius: 1000px;
+  background:
+    radial-gradient(
+      circle at 50% 0%,
+      oklch(0.53 0.15 279 / 0) 0% 60%,
+      oklch(0.53 0.15 279 / 0.125) 70%,
+      oklch(0.53 0.15 279 / 0.325) 80%,
+      oklch(0.53 0.15 279 / 0) 100%
+    ),
+    linear-gradient(to top, #9b91ed, #d8d7ff);
+  color: #191827;
+  font: inherit;
+  font-weight: 500;
+  cursor: pointer;
+
+  &::before {
+    position: absolute;
+    top: 4px;
+    right: 16px;
+    left: 16px;
+    height: 10px;
+    border-top: 4px solid #f8f7ff;
+    border-radius: 100px 100px 0 0;
+    content: "";
+    opacity: 0.625;
+    filter: blur(4px);
+  }
+}
+
+.shimmer-stage {
+  display: grid;
+  place-items: center;
+  min-height: 60vh;
+  background: #191827;
+  color-scheme: dark;
+}
+@keyframes shimmerFade {
+  0% {
+    transform: translateX(-100%);
+  }
+
+  100% {
+    transform: translateX(100%);
+  }
+}
+.shimmer {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  animation: shimmerFade forwards;
+  height: 100%;
+  background: linear-gradient(to right, transparent, #ecebff, transparent);
+}

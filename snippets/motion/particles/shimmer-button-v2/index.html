@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <template data-html-content="snippet-head"></template>
+    <link rel="stylesheet" href="./style.css" />
+    <style>
+      .shimmer-button {
+        overflow: hidden;
+      }
+
+      .shimmer {
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(
+          to right,
+          transparent,
+          #ecebff,
+          transparent
+        );
+        transform: translateX(-100%);
+        opacity: 0.5;
+        pointer-events: none;
+        transition: transform 1000ms;
+      }
+
+      .shimmer-button:hover .shimmer,
+      .shimmer-button:focus-visible .shimmer {
+        transform: translateX(100%);
+      }
+    </style>
+    <title>Shimmer button v2</title>
+  </head>
+  <body data-theme="%DEFAULT_THEME%">
+    <template data-html-script="snippet-theme"></template>
+    <main class="snippet">
+      <h1 class="snippet-title">Shimmer button v2</h1>
+      <div class="shimmer-stage">
+        <button type="button" class="shimmer-button">
+          Buy Now
+          <span class="shimmer" aria-hidden="true"></span>
+        </button>
+      </div>
+    </main>
+  </body>
+</html>
