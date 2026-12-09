@@ -42,7 +42,7 @@ pnpm dev
 ### Adding a snippet
 
 Snippets live in three levels: section, category, snippet. For example,
-`snippets/css/layout/aspect-ratio/` appears under CSS → Layout.
+`snippets/modern-web/layout/aspect-ratio/` appears under Modern Web → Layout.
 
 ```
 snippets/
