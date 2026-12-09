@@ -1,5 +1,5 @@
 html {
-  --red: oklch(0.65 0.3 19.41);
+  --like-accent: #a88af9;
 }
 
 .particleButton {
@@ -12,16 +12,16 @@ html {
   cursor: pointer;
 
   &:hover {
-    background: hsl(0deg 0% 100% / 0.1);
+    background: hsl(260deg 80% 70% / 0.15);
 
     path {
-      stroke: var(--red);
+      stroke: var(--like-accent);
     }
   }
 
   &.liked path {
-    stroke: var(--red);
-    fill: var(--red);
+    stroke: var(--like-accent);
+    fill: var(--like-accent);
   }
 }
 
