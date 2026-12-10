@@ -1,4 +1,4 @@
-import { random, range } from "./utils.js";
+import { random, range } from "../utils.js";
 
 const btn = document.querySelector(".particleButton");
 

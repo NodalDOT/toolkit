@@ -1,4 +1,4 @@
-import { random, range } from "../like-button/utils";
+import { random, range } from "../utils.js";
 const btn = document.querySelector(".particleButton");
 const starryNight = document.querySelector('.starry-night')
 
