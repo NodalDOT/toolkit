@@ -46,13 +46,9 @@
 }
 
 .particle {
-  display: grid;
-  place-items: center;
   width: var(--particle-size);
   height: var(--particle-size);
-  color: #d8d7ff;
-  line-height: 1;
-  font-size: var(--particle-size);
+  background: #d8d7ff;
 }
 
 .centered {
