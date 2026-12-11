@@ -2,8 +2,6 @@ body {
   display: flex;
   flex-direction: column;
   height: 100vh;
-  background: hsl(210deg 15% 6%);
-  color: white;
 }
 
 .snippet {
