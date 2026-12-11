@@ -1,0 +1,52 @@
+.coffee-card {
+  padding-block-end: 2rem;
+  overflow: clip;
+  border-radius: 0.5rem;
+  background: white;
+  color: #27202b;
+  text-align: center;
+}
+
+.emojiWrapper {
+  position: relative;
+  height: 120px;
+  overflow: hidden;
+  background: hsl(350deg 50% 95%);
+  font-size: 2rem;
+  user-select: none;
+}
+
+@keyframes emojiTransform {
+  from {
+    transform: translate(-50%, -100%);
+  }
+
+  to {
+    transform: translate(-50%, 120px);
+  }
+}
+
+.emoji {
+  position: absolute;
+  top: 0;
+  animation: emojiTransform linear forwards;
+}
+
+.avatar {
+  position: relative;
+  display: grid;
+  place-items: center;
+  margin-inline: auto;
+  margin-block-start: -4rem;
+  width: 8rem;
+  height: 8rem;
+  border: 0.5rem solid white;
+  border-radius: 50%;
+  background: hsl(50deg 80% 85%);
+  font-size: 3rem;
+}
+
+.coffee-card h2 {
+  margin-block: 1rem;
+  font-size: 1.25rem;
+}
