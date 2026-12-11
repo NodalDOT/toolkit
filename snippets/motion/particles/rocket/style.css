@@ -1,0 +1,41 @@
+.rocket {
+  position: relative;
+  z-index: 2;
+  aspect-ratio: 500 / 503;
+  width: 125px;
+  max-width: 100%;
+
+  @media (prefers-reduced-motion: no-preference) {
+    animation: rocketHover 1.2s ease-in-out infinite alternate;
+  }
+}
+
+@keyframes rocketHover {
+  to {
+    transform: translateY(-4px);
+  }
+}
+
+@keyframes flame {
+  to {
+    transform: translateX(-50%) translate(var(--x), var(--y));
+    opacity: 0;
+  }
+}
+
+.particle {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  transform: translateX(-50%);
+  animation: flame var(--flame-duration) ease-out forwards;
+  pointer-events: none;
+}
+
+.rocketWrapper {
+  position: relative;
+  width: fit-content;
+}
