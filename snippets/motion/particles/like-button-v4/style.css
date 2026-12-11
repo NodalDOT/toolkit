@@ -1,0 +1,73 @@
+html {
+  --like-accent: #a88af9;
+}
+
+.particleButton {
+  position: relative;
+  padding: 16px;
+  width: fit-content;
+  border: none;
+  border-radius: 50%;
+  background: transparent;
+  cursor: pointer;
+
+  &:hover {
+    background: hsl(260deg 80% 70% / 0.15);
+
+    path {
+      stroke: var(--like-accent);
+    }
+  }
+
+  &.liked path {
+    stroke: var(--like-accent);
+    fill: var(--like-accent);
+  }
+}
+
+.particleButton svg {
+  position: relative;
+  display: block;
+  width: 3rem;
+  height: 3rem;
+}
+
+.visually-hidden:not(:focus):not(:active) {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+@keyframes fadeOut {
+  from {
+    opacity: 1;
+  }
+
+  to {
+    opacity: 0;
+  }
+}
+
+@keyframes fromCenter {
+  to {
+    transform: translate(var(--x), var(--y));
+  }
+}
+
+.particle {
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #a88af9;
+  animation:
+    fadeOut var(--fade-duration) forwards,
+    fromCenter 500ms forwards;
+  pointer-events: none;
+}
