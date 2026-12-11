@@ -4,7 +4,10 @@ type Executor<T> = (resolve: Resolve<T>, reject: Reject) => void;
 type Reaction = (result: unknown) => void;
 
 type OnFulfilled<T, R> = ((value: T) => R | PromiseLike<R>) | null | undefined;
-type OnRejected<R> = ((reason: unknown) => R | PromiseLike<R>) | null | undefined;
+type OnRejected<R> =
+  | ((reason: unknown) => R | PromiseLike<R>)
+  | null
+  | undefined;
 
 type PromiseStatus = "pending" | "fulfilled" | "rejected";
 

@@ -51,7 +51,10 @@
   .overlay {
     position: fixed;
     position-anchor: --trigger;
-    position-try-fallbacks: flip-block, flip-inline, flip-block flip-inline;
+    position-try-fallbacks:
+      flip-block,
+      flip-inline,
+      flip-block flip-inline;
     top: anchor(bottom);
     right: auto;
     bottom: auto;

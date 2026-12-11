@@ -53,7 +53,7 @@
   }
 
   .subgrid-demo:has(.subgrid-toggle input:checked) .card {
-    grid-row: span 3;
     grid-template-rows: subgrid;
+    grid-row: span 3;
   }
 }

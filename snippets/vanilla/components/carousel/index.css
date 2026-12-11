@@ -3,8 +3,8 @@ section {
 
   display: grid;
   gap: var(--gap);
-  min-width: 0;
   padding-block-start: var(--gap);
+  min-width: 0;
   border: 1px solid var(--border);
   border-radius: var(--radius-md);
   background: var(--surface);
@@ -27,8 +27,8 @@ section > header > :is(h2, h3) {
   grid-auto-flow: column;
   gap: calc(var(--gap) / 2);
   margin: 0;
-  padding-block-end: var(--gap);
   padding-inline: var(--gap);
+  padding-block-end: var(--gap);
   overflow-x: auto;
   scroll-padding-inline: var(--gap);
   scroll-snap-type: inline mandatory;
