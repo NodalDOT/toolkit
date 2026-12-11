@@ -1,22 +1,5 @@
-body {
-  display: flex;
-  flex-direction: column;
-  height: 100vh;
-}
-
-.snippet {
-  display: flex;
-  flex: 1;
-  flex-direction: column;
-}
-
-.wrapper {
-  display: grid;
-  flex: 1;
-  place-content: center;
-}
-
 .bar {
+  margin-block: 16px;
   width: 100px;
   height: 30px;
   border-radius: 3px;
@@ -27,9 +10,8 @@ body {
 .controls {
   display: flex;
   flex-direction: column;
-  align-items: center;
+  align-items: start;
   gap: 8px;
-  padding: 16px;
   text-transform: uppercase;
   font-weight: bold;
   font-size: 0.875rem;
