@@ -29,4 +29,4 @@ Check out [Google](https://google.com) or [GitHub](https://github.com).
 | Alice | 25 | NYC |
 | Bob | 30 | LA |
 | Charlie | 35 | Chicago |
-`
+`;
