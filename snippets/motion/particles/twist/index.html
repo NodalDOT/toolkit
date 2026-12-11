@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <template data-html-content="snippet-head"></template>
+    <link rel="stylesheet" href="./reset.css" />
+    <link rel="stylesheet" href="./style.css" />
+    <title>Twist</title>
+  </head>
+  <body data-theme="%DEFAULT_THEME%">
+    <template data-html-script="snippet-theme"></template>
+    <main class="snippet">
+      <h1 class="snippet-title">twist</h1>
+      <div class="wrapper">
+        <div class="bar"></div>
+      </div>
+
+      <div class="controls">
+        <label for="slider">Rotate Amount</label>
+        <input type="range" id="slider" min="0" max="180" value="0" />
+      </div>
+    </main>
+    <script type="module" src="./script.js"></script>
+  </body>
+</html>
