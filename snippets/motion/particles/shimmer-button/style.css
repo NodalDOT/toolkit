@@ -44,6 +44,7 @@
   background: #191827;
   color-scheme: dark;
 }
+
 @keyframes shimmerFade {
   0% {
     transform: translateX(-100%);
@@ -53,11 +54,12 @@
     transform: translateX(100%);
   }
 }
+
 .shimmer {
   position: absolute;
   inset: 0;
   width: 100%;
-  animation: shimmerFade forwards;
   height: 100%;
   background: linear-gradient(to right, transparent, #ecebff, transparent);
+  animation: shimmerFade forwards;
 }

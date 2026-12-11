@@ -54,18 +54,18 @@ html {
 
 @keyframes fromCenter {
   from {
-      transform: translate(0px, 0px);
+    transform: translate(0px, 0px);
   }
 }
 
 .particle {
   position: absolute;
+  inset: 0;
+  margin: auto;
   width: 12px;
   height: 12px;
   border-radius: 50%;
   background: #a88af9;
-  margin: auto;
-  inset: 0;
   animation:
     fadeOut var(--fade-duration) forwards,
     fromCenter 500ms;
